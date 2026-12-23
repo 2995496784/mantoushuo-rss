@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>馒头说</title>
+    <link>https://2995496784.github.io/mantoushuo-rss/feed.xml</link>
+    <atom:link href="https://2995496784.github.io/mantoushuo-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>微信公众号「馒头说」最新文章（标题链接版，点击标题阅读原文）</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 23 Dec 2026 22:58:00 +0800</lastBuildDate>
+    <ttl>10080</ttl>
+    <item>
+      <title>【读书会】2026年，我和1900多个人一起，认</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzA3OTI1MjAzNw==&amp;mid=2459841052&amp;idx=1&amp;sn=dc857ac28a007edfd836ff7cbbd0941c&amp;scene=58&amp;subscene=0</link>
+      <guid isPermaLink="false">mantoushuo-2459841052</guid>
+      <pubDate>Tue, 15 Dec 2026 13:07:00 +0800</pubDate>
+      <description>点击标题阅读原文。</description>
+    </item>
+    <item>
+      <title>【读书会】2026年，我和1900多个人一起，认真读了12本好书</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzA3OTI1MjAzNw==&amp;mid=2459841040&amp;idx=1&amp;sn=89d7375ca038d714d80133421de3a1e4&amp;chksm=89699d55a1b095c050b9ecce8c4cf86970af3ac79fc1065de1416ebd6b7c6b080bd7c57c7cdb#rd</link>
+      <guid isPermaLink="false">mantoushuo-2459841040</guid>
+      <pubDate>Tue, 15 Dec 2026 12:29:00 +0800</pubDate>
+      <description>点击标题阅读原文。</description>
+    </item>
+    <item>
+      <title>1992年，那些“屋顶上的韩国人”</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzA3OTI1MjAzNw==&amp;mid=2459841006&amp;idx=1&amp;sn=0f9fd1574c4f32dace16a3c207709c8e&amp;chksm=89c5e9e9baec60fe27241263e07caa8893854ef49bce419d79b1e2c1c7ff945818ca1a0936f7#rd</link>
+      <guid isPermaLink="false">mantoushuo-2459841006</guid>
+      <pubDate>Mon, 14 Dec 2026 09:02:00 +0800</pubDate>
+      <description>点击标题阅读原文。</description>
+    </item>
+  </channel>
+</rss>
